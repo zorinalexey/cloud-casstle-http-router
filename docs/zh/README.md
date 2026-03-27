@@ -637,7 +637,7 @@ Permission is hereby granted, free of charge, to any person obtaining a copy...
 
 - [PHPUnit](https://phpunit.de/) - 测试
 - [PHPStan](https://phpstan.org/) - 静态分析
-- [PHPCS](https://github.com/squizlabs/PHP_CodeSniffer) - 代码风格
+- [PHPCS](https://github.com/PHPCSStandards/PHP_CodeSniffer) - 代码风格
 - [PHPBench](https://phpbench.readthedocs.io/) - 基准测试
 - [Rector](https://getrector.org/) - 重构
 

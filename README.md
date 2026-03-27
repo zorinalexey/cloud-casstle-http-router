@@ -640,7 +640,7 @@ Permission is hereby granted, free of charge, to any person obtaining a copy...
 
 - [PHPUnit](https://phpunit.de/) - Тестирование
 - [PHPStan](https://phpstan.org/) - Статический анализ
-- [PHPCS](https://github.com/squizlabs/PHP_CodeSniffer) - Code Style
+- [PHPCS](https://github.com/PHPCSStandards/PHP_CodeSniffer) - Code Style
 - [PHPBench](https://phpbench.readthedocs.io/) - Бенчмарки
 - [Rector](https://getrector.org/) - Рефакторинг
 
