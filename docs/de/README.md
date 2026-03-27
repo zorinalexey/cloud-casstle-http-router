@@ -637,7 +637,7 @@ Vielen Dank an alle [Mitwirkenden](../../CONTRIBUTORS.md) für ihren Beitrag zum
 
 - [PHPUnit](https://phpunit.de/) - Testing
 - [PHPStan](https://phpstan.org/) - Statische Analyse
-- [PHPCS](https://github.com/squizlabs/PHP_CodeSniffer) - Code-Stil
+- [PHPCS](https://github.com/PHPCSStandards/PHP_CodeSniffer) - Code-Stil
 - [PHPBench](https://phpbench.readthedocs.io/) - Benchmarks
 - [Rector](https://getrector.org/) - Refactoring
 
